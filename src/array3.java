@@ -2,13 +2,16 @@ public class array3 {
     public static void main(String[] args) {
         int[] a = {10, 20, 30, 40,50};
         int b = 0;
-        int c = a.length;
+        int c = 0;
         for (int s : a){
-            b+=s;
+            if (s > c){
+                c = s;
+            }else{
+                continue;
+            }
         }
-        float d = b/c;
-        System.out.println(b);
-        System.out.println(d);
+        System.out.println(c);
+
 
     }
 }
