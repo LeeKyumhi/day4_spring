@@ -1,9 +1,13 @@
-public class array {
+public class array2 {
     public static void main(String[] args) {
         int[] a = {10, 20, 30, 40,50};
+        int b = 0;
+        int c = a.length;
         for (int s : a){
-            System.out.println(s);
-
+            b+=s;
         }
+        System.out.println(b);
+        System.out.println(b/c);
+
     }
 }
