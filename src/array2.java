@@ -7,7 +7,8 @@ public class array2 {
             b+=s;
         }
         System.out.println(b);
-        System.out.println(b/c);
+        float d = b/c;
+        System.out.println(d);
 
     }
 }
